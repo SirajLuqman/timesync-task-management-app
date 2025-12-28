@@ -1,0 +1,24 @@
+<resources>
+    <style name="Theme.TimeSync" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Primary Color - Orange -->
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryVariant">@color/primaryDarkColor</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Add the ToolbarTitleStyle here -->
+    <style name="ToolbarTitleStyle">
+        <item name="android:textColor">@android:color/white</item>  <!-- White text for the toolbar title -->
+        <item name="android:textSize">20sp</item>  <!-- Set title size -->
+        <item name="android:textStyle">bold</item>  <!-- Bold title -->
+    </style>
+
+    <!-- Custom style for Bottom Navigation item text -->
+    <style name="BottomNavItemTextBold">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>  <!-- You can adjust the font size here -->
+    </style>
+
+</resources>

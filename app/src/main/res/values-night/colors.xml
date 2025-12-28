@@ -1,0 +1,19 @@
+<resources>
+    <!-- Common Colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="gray">#757575</color>
+    <color name="red">#F44336</color>
+    <color name="orange">#FF9800</color>
+    <color name="green">#4CAF50</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="primaryColor">#212121</color> <!-- Dark Gray -->
+    <color name="primaryDarkColor">#000000</color> <!-- Black -->
+    <color name="app_background">#121212</color> <!-- Very Dark Gray -->
+    <color name="primaryTextColor">#FFFFFF</color> <!-- White Text -->
+    <color name="secondaryTextColor">#B0B0B0</color> <!-- Light Gray Text -->
+
+    <!-- Accent Colors -->
+    <color name="accentColor">#BB86FC</color> <!-- Light Purple Accent -->
+</resources>

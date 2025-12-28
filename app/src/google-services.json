@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "507561703390",
+    "project_id": "timesync-ed197",
+    "storage_bucket": "timesync-ed197.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:507561703390:android:9c1c32f7b64ea5480f4f4f",
+        "android_client_info": {
+          "package_name": "com.timesync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGyJ-Ms0buuAvbFvKkm34sgevnQ2YbBjI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

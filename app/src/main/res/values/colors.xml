@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="charcoal_black">#3B3B3B</color>
+    <color name="graphite_black">#525252</color>
+    <color name="midnight_black">#0D0D0D</color>
+    <color name="onyx_black">#3F3F3F</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#1E88E5</color>
+    <color name="gray">#757575</color>
+    <color name="primaryColor">#FFA500</color> <!-- Orange -->
+    <color name="primaryDarkColor">#FF8C00</color> <!-- Darker Orange -->
+    <color name="accentColor">#FFB84D</color> <!-- Lighter Orange Accent -->
+    <color name="colorPrimary">#6200EE</color>
+    <color name="cream">#FFF5E1</color>
+    <color name="red">#F44336</color>
+    <color name="orange">#FF9800</color>
+    <color name="green">#4CAF50</color>
+    <color name="app_background">#FAF0E6</color>
+    <color name="colorGray">#9E9E9E</color>
+    <color name="card_background_color">#FFFFFF</color>
+    <color name="card_stroke_color">#E0E0E0</color>
+    <color name="secondary_text">#757575</color>
+
+</resources>
